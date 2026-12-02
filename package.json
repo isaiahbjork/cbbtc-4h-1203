@@ -1,0 +1,7 @@
+{
+  "name": "cbbtc-4h-1203",
+  "private": true,
+  "type": "module",
+  "description": "A paper-trading bot for make.fun's 4-hour cbBTC scalp race on 1-minute bars.",
+  "license": "MIT"
+}
